@@ -1,0 +1,7 @@
+firm-mcp-server.env
+mcp-legal-data/
+runtime/
+*.tar.gz
+*.log
+cert.pem
+key.pem
